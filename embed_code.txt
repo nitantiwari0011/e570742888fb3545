@@ -1,0 +1,12 @@
+Video URL:
+https://nitantiwari0011.github.io/player/?list=https://raw.githubusercontent.com/nitantiwari0011/e570742888fb3545/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://nitantiwari0011.github.io/player/?list=https://raw.githubusercontent.com/nitantiwari0011/e570742888fb3545/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/Dg9smrgY/Toonworld4all-Jo-Jo-s-Bizarre-Adventure-S01-E03-1080p-x265-10bit-BDRip-Hindi-Eng-Jap-ESub-thumbnai.jpg
+
+Subtitles:
+  - eng (Signs / Songs): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/9164d7a2b392e05e_eng_0.srt
+  - eng (English): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/ed254c81c1ee90d0_eng_1.srt
